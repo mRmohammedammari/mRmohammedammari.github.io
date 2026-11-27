@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammed Ammari — Développeur Full Stack .NET / Angular</title>
+  <meta name="description" content="Portfolio de Mohammed Ammari, développeur Full Stack .NET / Angular basé à Casablanca : projets, expériences et compétences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="logo" href="#top">M<span>.</span>Ammari</a>
+    <nav>
+      <a href="#projets">Projets</a>
+      <a href="#experience">Expérience</a>
+      <a href="#competences">Compétences</a>
+      <a href="#formation">Formation</a>
+      <a href="#contact" class="btn small">Me contacter</a>
+      <button id="theme" class="icon-btn" aria-label="Changer de thème">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span> Disponible pour de nouvelles opportunités</p>
+        <h1>Je conçois des applications <em>métier</em> robustes et élégantes.</h1>
+        <p class="lead">Développeur Full Stack <strong>.NET / Angular</strong> avec 7 ans d'expérience, basé à Casablanca. Assurance, paie, supervision : je transforme des besoins complexes en logiciels fiables.</p>
+        <div class="cta">
+          <a href="#projets" class="btn">Voir mes projets</a>
+          <a href="#contact" class="btn ghost">Me contacter</a>
+        </div>
+        <ul class="stats">
+          <li><b data-count="7">0</b><span>ans d'expérience</span></li>
+          <li><b data-count="4">0</b><span>entreprises</span></li>
+          <li><b class="proj" data-count="8">0</b><span>projets présentés</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="photo-frame"><img src="photo.png" alt="Portrait de Mohammed Ammari"></div>
+        <div class="chip c1">C# · .NET Core</div>
+        <div class="chip c2">Angular</div>
+        <div class="chip c3">SQL Server</div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+      <div class="head reveal"><p class="eyebrow">Réalisations</p><h2>Projets sélectionnés</h2>
+        <p class="sub">Une sélection de projets menés en entreprise et en indépendant.</p></div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="grid" id="projects"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt">
+      <div class="head reveal"><p class="eyebrow">Parcours</p><h2>Expérience professionnelle</h2></div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section id="competences" class="section">
+      <div class="head reveal"><p class="eyebrow">Stack</p><h2>Compétences</h2></div>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <!-- FORMATION -->
+    <section id="formation" class="section alt">
+      <div class="head reveal"><p class="eyebrow">Éducation</p><h2>Formation &amp; langues</h2></div>
+      <div class="edu-wrap">
+        <div class="edu" id="edu"></div>
+        <div class="langs reveal">
+          <h3>Langues</h3>
+          <div class="lang"><span>Arabe</span><i style="--w:100%"></i><em>Langue maternelle</em></div>
+          <div class="lang"><span>Français</span><i style="--w:88%"></i><em>Courant</em></div>
+          <div class="lang"><span>Anglais</span><i style="--w:60%"></i><em>Technique</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="contact reveal">
+        <h2>Travaillons ensemble</h2>
+        <p>Un projet, une mission ou une opportunité ? Écrivez-moi, je réponds rapidement.</p>
+        <a class="btn big" href="mailto:mr.ammari.mohammed@gmail.com">mr.ammari.mohammed@gmail.com</a>
+        <p class="loc">📍 Casablanca, Maroc</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Mohammed Ammari</span><a href="#top">↑ Haut de page</a></footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
